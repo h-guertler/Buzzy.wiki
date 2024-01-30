@@ -22,11 +22,12 @@
 
     * Logged in users can create groups for users with common interests.
     * Logged in users can edit and delete their own groups.
+    * Logged in users can join groups other users have created.
     * All users can view public groups.
 
 5. Tags
 
-    * Logged in users can add tags to their groups and events.
+    * Logged in users can add tags to their own groups and events.
 
 6. Search
 
