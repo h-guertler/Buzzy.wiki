@@ -12,23 +12,29 @@
     * Logged in users can edit and delete their own events.
     * All users can view public events.
 
-3. Favorites
+3. Event Images
+    * Logged in users can create event images.
+    * Logged in users can edit and delete their own event images.
+    * Users who have permission to view an event can view all associated event images
+
+4. Favorites
 
     * Logged in users can favorite events.
     * Logged in users can remove their own favorite from events.
     * All users can see how many users have favorited a public event.
 
-4. Groups
+
+5. Tags
+
+    * Logged in users can add tags to their own groups and events.
+
+6. Groups
 
     * Logged in users can create groups for users with common interests.
     * Logged in users can edit and delete their own groups.
     * Logged in users can join groups other users have created.
     * All users can view public groups.
 
-5. Tags
-
-    * Logged in users can add tags to their own groups and events.
-
-6. Search
+7. Search
 
     * Users can search for events, groups, and other users by keyword or tag.
