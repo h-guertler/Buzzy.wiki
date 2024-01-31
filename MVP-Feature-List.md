@@ -14,9 +14,9 @@
 
 3. Favorites
 
-    * Logged in users can favorite events and groups.
-    * Logged in users can remove their own favorite from events and groups.
-    * All users can see how many users have favorited a public event or group.
+    * Logged in users can favorite events.
+    * Logged in users can remove their own favorite from events.
+    * All users can see how many users have favorited a public event.
 
 4. Groups
 
