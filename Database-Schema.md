@@ -1,1 +1,1 @@
-![buzzy schema](https://github.com/h-guertler/Buzzy/assets/24300703/a73d0707-8f8b-47e0-af32-dffde454bd5a)
+![schema w url](https://github.com/h-guertler/Buzzy/assets/24300703/55ba9dee-018f-4d9c-8b74-0ac2ef242398)
