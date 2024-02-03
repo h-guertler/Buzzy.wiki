@@ -60,10 +60,10 @@ Create Event Image
     * The user must be an owner or attendee of the event
 
 View Event Images
-`/api/events/:eventId`
+`/api/events/:eventId/images`
 * method = GET
 * Authorization
-    * If user is not logged in, the event must be public
+    * If the event is public, no login is required
     * If the event is private, the user must be the owner or an attendee
 
 Edit Event Image
