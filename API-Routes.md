@@ -16,8 +16,14 @@ User Log Out
 * Authorization
     * User must be logged in
 
-View User Profile
-`/api/users/:userId`
+View User's Events
+`/api/users/:userId/events`
+* method = GET
+* Authorization
+    * N/A
+
+View User's Event Images
+`/api/users/:userId/eventImages`
 * method = GET
 * Authorization
     * N/A
@@ -87,6 +93,12 @@ Delete Event Favorite
 * method = DELETE
 * Authorization
     * Logged in user must own the favorite
+
+View User's Event Favorites
+`/api/users/:userId/favorites`
+* method = GET
+* Authorization
+    * Logged in user must own the favorites
 
 Create Group
 `/api/groups/new`
